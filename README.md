@@ -13,6 +13,7 @@ I love to learn and discover innovative methods to safeguard our digital future.
 
 ## 🔗 Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/soumilidey2005)
+- [email](mailto:soumilidey288@gmail.com)
 
 ---
 
